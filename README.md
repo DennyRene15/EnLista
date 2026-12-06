@@ -2,7 +2,7 @@
 
 **Universidad Dominicana O&M, recinto La Romana**  
 **Asignatura:** Programación de Dispositivos Móviles  
-**Estudiante:** Denny René Yules  
+**Estudiante:** Denny Elias Rene Yules  
 **Profesor:** Ing. Jaime Vilorio Green
 
 Para mi proyecto final individual desarrollé **En Lista**, una aplicación móvil que permite crear, ver, editar y eliminar tareas.
