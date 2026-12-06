@@ -1,0 +1,7 @@
+{
+  "expo": {
+    "name": "En Lista", "slug": "mis-tareas-denny", "scheme": "mistareas",
+    "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"], "plugins": ["expo-router", "expo-sqlite"]
+  }
+}
