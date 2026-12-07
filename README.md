@@ -5,7 +5,7 @@
 **Estudiante:** Denny Elias Rene Yules  
 **Profesor:** Ing. Jaime Vilorio Green
 
-Para mi proyecto final individual desarrollé **En Lista**, una aplicación móvil que permite crear, ver, editar y eliminar tareas.
+**En Lista** es una aplicación móvil para crear, ver, editar y eliminar tareas.
 
 Usé React Native con Expo y TypeScript. Organicé la navegación con Expo Router y guardé las tareas con SQLite, así que los cambios se conservan al cerrar y volver a abrir la aplicación.
 
